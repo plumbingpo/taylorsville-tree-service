@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://taylorsvilletreeservice.com/sitemap.xml
